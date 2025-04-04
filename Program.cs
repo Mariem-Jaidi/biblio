@@ -20,4 +20,3 @@ namespace biblio
         }
     }
 }
-//njareb tawa modification 1114
