@@ -16,5 +16,18 @@ namespace biblio
         {
             InitializeComponent();
         }
+
+        private void book_inside_Load(object sender, EventArgs e)
+        {
+        }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+            next1 nextForm = new next1();
+            nextForm.Show();
+            this.Hide();
+        }
+
+
     }
 }

@@ -72,6 +72,36 @@
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>
     </Compile>
+    <Compile Include="next1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="next1.Designer.cs">
+      <DependentUpon>next1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="next2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="next2.Designer.cs">
+      <DependentUpon>next2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="next3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="next3.Designer.cs">
+      <DependentUpon>next3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="next4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="next4.Designer.cs">
+      <DependentUpon>next4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="next5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="next5.Designer.cs">
+      <DependentUpon>next5.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SignUp.cs">
@@ -91,6 +121,21 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="next1.resx">
+      <DependentUpon>next1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="next2.resx">
+      <DependentUpon>next2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="next3.resx">
+      <DependentUpon>next3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="next4.resx">
+      <DependentUpon>next4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="next5.resx">
+      <DependentUpon>next5.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -150,6 +195,75 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\R %282%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223108.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223354.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223639.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223708.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223737.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223913.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223953.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 224034.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223805.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2231081.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2236391.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2237081.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2237371.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2238051.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 223833.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\images.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\93634.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail5.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

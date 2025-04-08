@@ -73,6 +73,26 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _93634 {
+            get {
+                object obj = ResourceManager.GetObject("93634", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap images {
+            get {
+                object obj = ResourceManager.GetObject("images", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap login {
             get {
                 object obj = ResourceManager.GetObject("login", resourceCulture);
@@ -96,6 +116,66 @@ namespace biblio.Properties {
         internal static System.Drawing.Bitmap OIP {
             get {
                 object obj = ResourceManager.GetObject("OIP", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail1 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail2 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail2", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail3 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail3", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail4 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail4", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail5 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail5", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -146,6 +226,156 @@ namespace biblio.Properties {
         internal static System.Drawing.Bitmap s11 {
             get {
                 object obj = ResourceManager.GetObject("s11", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223108 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223108", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2231081 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2231081", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223354 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223354", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223639 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223639", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2236391 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2236391", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223708 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223708", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2237081 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2237081", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223737 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223737", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2237371 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2237371", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223805 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223805", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2238051 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2238051", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223833 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223833", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223913 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223913", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_223953 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223953", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_224034 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 224034", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

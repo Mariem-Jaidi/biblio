@@ -16,7 +16,7 @@ namespace biblio
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new _1st_interface_biblio_or_student());
+            Application.Run(new book_inside());
         }
     }
 }
