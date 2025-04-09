@@ -53,5 +53,13 @@ namespace biblio
                 return count == 1;
             }
         }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
+        {
+            // Navigate to the next5 form
+            next5 nextForm = new next5();
+            nextForm.Show();
+            this.Hide();
+        }
     }
 }

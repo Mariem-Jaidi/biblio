@@ -83,6 +83,66 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _936341 {
+            get {
+                object obj = ResourceManager.GetObject("936341", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _936342 {
+            get {
+                object obj = ResourceManager.GetObject("936342", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _936343 {
+            get {
+                object obj = ResourceManager.GetObject("936343", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _936344 {
+            get {
+                object obj = ResourceManager.GetObject("936344", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Design_of_click_icon_with_hand_cursor__Hand_is_pushing_the_button {
+            get {
+                object obj = ResourceManager.GetObject("Design-of-click-icon-with-hand-cursor.-Hand-is-pushing-the-button", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Design_of_click_icon_with_hand_cursor1 {
+            get {
+                object obj = ResourceManager.GetObject("Design-of-click-icon-with-hand-cursor1", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap images {
             get {
                 object obj = ResourceManager.GetObject("images", resourceCulture);
@@ -183,6 +243,16 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap png_transparent_computer_icons_video_next_button_angle_text_trademark_thumbnail6 {
+            get {
+                object obj = ResourceManager.GetObject("png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail6", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap R {
             get {
                 object obj = ResourceManager.GetObject("R", resourceCulture);
@@ -246,6 +316,16 @@ namespace biblio.Properties {
         internal static System.Drawing.Bitmap Screenshot_2025_04_08_2231081 {
             get {
                 object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2231081", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2231082 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2231082", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -363,6 +443,16 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2239131 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2239131", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Screenshot_2025_04_08_223953 {
             get {
                 object obj = ResourceManager.GetObject("Screenshot 2025-04-08 223953", resourceCulture);
@@ -373,9 +463,29 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2239531 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2239531", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Screenshot_2025_04_08_224034 {
             get {
                 object obj = ResourceManager.GetObject("Screenshot 2025-04-08 224034", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap Screenshot_2025_04_08_2240341 {
+            get {
+                object obj = ResourceManager.GetObject("Screenshot 2025-04-08 2240341", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

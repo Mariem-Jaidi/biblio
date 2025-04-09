@@ -130,6 +130,7 @@
             // 
             // pictureBox5
             // 
+            this.pictureBox5.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureBox5.Image = global::biblio.Properties.Resources.R;
             this.pictureBox5.Location = new System.Drawing.Point(420, 388);
             this.pictureBox5.Name = "pictureBox5";
@@ -141,6 +142,7 @@
             // 
             // pictureBox4
             // 
+            this.pictureBox4.Cursor = System.Windows.Forms.Cursors.Hand;
             this.pictureBox4.Image = global::biblio.Properties.Resources.login;
             this.pictureBox4.Location = new System.Drawing.Point(243, 312);
             this.pictureBox4.Name = "pictureBox4";

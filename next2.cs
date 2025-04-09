@@ -30,5 +30,26 @@ namespace biblio
             previousForm.Show();
             this.Hide();
         }
+
+        private void pictureBox5_Click(object sender, EventArgs e)
+        {
+            ph2 ph2Form = new ph2();
+            ph2Form.Show();
+            this.Hide();
+        }
+
+        private void pictureBox4_Click(object sender, EventArgs e)
+        {
+            ph1 ph1Form = new ph1();
+            ph1Form.Show();
+            this.Hide();
+        }
+
+        private void pictureBox6_Click(object sender, EventArgs e)
+        {
+            ph3 ph3Form = new ph3();
+            ph3Form.Show();
+            this.Hide();
+        }
     }
 }

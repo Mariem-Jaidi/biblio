@@ -102,6 +102,24 @@
     <Compile Include="next5.Designer.cs">
       <DependentUpon>next5.cs</DependentUpon>
     </Compile>
+    <Compile Include="ph1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ph1.Designer.cs">
+      <DependentUpon>ph1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ph2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ph2.Designer.cs">
+      <DependentUpon>ph2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ph3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ph3.Designer.cs">
+      <DependentUpon>ph3.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="SignUp.cs">
@@ -136,6 +154,15 @@
     </EmbeddedResource>
     <EmbeddedResource Include="next5.resx">
       <DependentUpon>next5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ph1.resx">
+      <DependentUpon>ph1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ph2.resx">
+      <DependentUpon>ph2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ph3.resx">
+      <DependentUpon>ph3.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
@@ -264,6 +291,39 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2231082.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\png-transparent-computer-icons-video-next-button-angle-text-trademark-thumbnail6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\936341.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Design-of-click-icon-with-hand-cursor.-Hand-is-pushing-the-button.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2239131.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\936342.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Design-of-click-icon-with-hand-cursor.-Hand-is-pushing-the-button1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2239531.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\936343.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Screenshot 2025-04-08 2240341.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\936344.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
