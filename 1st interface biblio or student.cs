@@ -50,5 +50,17 @@ namespace biblio
             biblioLoginForm.Show();
             this.Hide();
         }
+
+        private void label4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox7_Click(object sender, EventArgs e)
+        {
+            biblio_login biblio_login_adminForm = new biblio_login();
+            biblio_login_adminForm.Show();
+            this.Hide();
+        }
     }
 }

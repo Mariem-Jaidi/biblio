@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="packages\LLamaSharp.Backend.Cpu.0.23.0\build\netstandard2.0\LLamaSharp.Backend.Cpu.props" Condition="Exists('packages\LLamaSharp.Backend.Cpu.0.23.0\build\netstandard2.0\LLamaSharp.Backend.Cpu.props')" />
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -8,10 +9,13 @@
     <OutputType>WinExe</OutputType>
     <RootNamespace>biblio</RootNamespace>
     <AssemblyName>biblio</AssemblyName>
-    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <FileAlignment>512</FileAlignment>
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
     <PlatformTarget>AnyCPU</PlatformTarget>
@@ -33,10 +37,14 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.Composition" />
     <Reference Include="System.Core" />
     <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -48,11 +56,22 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="1ere etudiant connected.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="1ere etudiant connected.Designer.cs">
+      <DependentUpon>1ere etudiant connected.cs</DependentUpon>
+    </Compile>
     <Compile Include="1st interface biblio or student.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="1st interface biblio or student.Designer.cs">
       <DependentUpon>1st interface biblio or student.cs</DependentUpon>
+    </Compile>
+    <Compile Include="bibiothèqueDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>bibiothèqueDataSet.xsd</DependentUpon>
     </Compile>
     <Compile Include="biblio_login.cs">
       <SubType>Form</SubType>
@@ -60,11 +79,27 @@
     <Compile Include="biblio_login.Designer.cs">
       <DependentUpon>biblio_login.cs</DependentUpon>
     </Compile>
+    <Compile Include="biblio_login_admin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="biblio_login_admin.Designer.cs">
+      <DependentUpon>biblio_login_admin.cs</DependentUpon>
+    </Compile>
     <Compile Include="book_inside.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="book_inside.Designer.cs">
       <DependentUpon>book_inside.cs</DependentUpon>
+    </Compile>
+    <Compile Include="borrow_book.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="borrow_book.Designer.cs">
+      <DependentUpon>borrow_book.cs</DependentUpon>
+    </Compile>
+    <Compile Include="chatbot.cs" />
+    <Compile Include="chatbot.Designer.cs">
+      <DependentUpon>chatbot.cs</DependentUpon>
     </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
@@ -128,14 +163,26 @@
     <Compile Include="SignUp.Designer.cs">
       <DependentUpon>SignUp.cs</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="1ere etudiant connected.resx">
+      <DependentUpon>1ere etudiant connected.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="1st interface biblio or student.resx">
       <DependentUpon>1st interface biblio or student.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="biblio_login.resx">
       <DependentUpon>biblio_login.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="biblio_login_admin.resx">
+      <DependentUpon>biblio_login_admin.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="book_inside.resx">
       <DependentUpon>book_inside.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="borrow_book.resx">
+      <DependentUpon>borrow_book.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="chatbot.resx">
+      <DependentUpon>chatbot.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>
@@ -177,6 +224,18 @@
     <EmbeddedResource Include="SignUp.resx">
       <DependentUpon>SignUp.cs</DependentUpon>
     </EmbeddedResource>
+    <None Include="bibiothèqueDataSet.xsc">
+      <DependentUpon>bibiothèqueDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="bibiothèqueDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>bibiothèqueDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="bibiothèqueDataSet.xss">
+      <DependentUpon>bibiothèqueDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -191,6 +250,7 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\41fe45d4f611cfac01de85d2638a18d2-login-purple-button-by-vexels.webp" />
     <None Include="Resources\s1.jpg" />
   </ItemGroup>
   <ItemGroup>
@@ -325,5 +385,20 @@
   <ItemGroup>
     <None Include="Resources\936344.png" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\chat.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\jd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\936345.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\LLamaSharp.Backend.Cpu.0.23.0\build\netstandard2.0\LLamaSharp.Backend.Cpu.props')" Text="$([System.String]::Format('$(ErrorText)', 'packages\LLamaSharp.Backend.Cpu.0.23.0\build\netstandard2.0\LLamaSharp.Backend.Cpu.props'))" />
+  </Target>
 </Project>

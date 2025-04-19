@@ -88,6 +88,13 @@ namespace biblio
             SignUp signUpForm = new SignUp();
             signUpForm.Show();
         }
+
+        private void pictureBox6_Click(object sender, EventArgs e)
+        {
+            book_inside biblioInsideForm = new book_inside();
+            biblioInsideForm.Show();
+            this.Hide();
+        }
     }
 }
 

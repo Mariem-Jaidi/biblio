@@ -31,5 +31,17 @@ namespace biblio
             nextForm.Show();
             this.Hide();
         }
+
+        private void pictureBox3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+            _1st_interface_biblio_or_student firstInterfaceForm = new _1st_interface_biblio_or_student();
+            firstInterfaceForm.Show();
+            this.Hide();
+        }
     }
 }

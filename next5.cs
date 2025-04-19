@@ -20,7 +20,7 @@ namespace biblio
         private void pictureBox2_Click(object sender, EventArgs e)
         {
             
-            biblio_login loginForm = new biblio_login();
+            Form1 loginForm = new Form1();
             loginForm.Show();
             this.Hide();
         }
@@ -30,6 +30,11 @@ namespace biblio
             next4 previousForm = new next4();
             previousForm.Show();
             this.Hide();
+        }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

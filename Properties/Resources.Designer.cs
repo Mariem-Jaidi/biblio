@@ -63,6 +63,16 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _41fe45d4f611cfac01de85d2638a18d2_login_purple_button_by_vexels {
+            get {
+                object obj = ResourceManager.GetObject("41fe45d4f611cfac01de85d2638a18d2-login-purple-button-by-vexels", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap _671_6712776_password_icon_png {
             get {
                 object obj = ResourceManager.GetObject("671-6712776_password-icon-png", resourceCulture);
@@ -123,6 +133,26 @@ namespace biblio.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _936345 {
+            get {
+                object obj = ResourceManager.GetObject("936345", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap chat {
+            get {
+                object obj = ResourceManager.GetObject("chat", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Design_of_click_icon_with_hand_cursor__Hand_is_pushing_the_button {
             get {
                 object obj = ResourceManager.GetObject("Design-of-click-icon-with-hand-cursor.-Hand-is-pushing-the-button", resourceCulture);
@@ -146,6 +176,16 @@ namespace biblio.Properties {
         internal static System.Drawing.Bitmap images {
             get {
                 object obj = ResourceManager.GetObject("images", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap jd {
+            get {
+                object obj = ResourceManager.GetObject("jd", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
